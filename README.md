@@ -1,5 +1,7 @@
 # Leonida Knowledge Base
 
+[![CI](https://github.com/MertTomak/leonida-knowledge-base/actions/workflows/ci.yml/badge.svg)](https://github.com/MertTomak/leonida-knowledge-base/actions/workflows/ci.yml)
+
 A small, source-grounded RAG knowledge base about GTA 6, built as the memory of a multi-agent content pipeline ([leonida-shorts-factory](https://github.com/MertTomak/leonida-shorts-factory)).
 
 The biggest risk for a game guide written by agents is a confident wrong answer. This knowledge base answers that problem in three ways:
@@ -63,8 +65,13 @@ npm install
 npm run build                                   # downloads the model once, builds the index
 npm run search -- "how do I fight the devil"
 npm run check                                   # verdict rules
-npm run eval                                    # rewrites eval/results.md
+npm test                                        # unit tests for the verdict rules
+npm run eval                                    # rewrites eval/results.md, fails below eval/baseline.json
 ```
+
+### CI and the eval gate
+
+Every push and pull request runs type checking, the verdict-rule unit tests, the verdict check over all claims and the full evaluation ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)). `npm run eval` exits with an error if hybrid retrieval or abstention drops below the minimums in [`eval/baseline.json`](eval/baseline.json), or if any claim breaks the verdict rules. A change to the data, the search or the model that makes answers worse fails CI, and with branch protection it can't be merged. The results table is posted to the run's summary.
 
 As an MCP server for Claude Code:
 

@@ -9,7 +9,8 @@
     "stats": "node src/cli.ts stats",
     "mcp": "node src/mcp.ts",
     "eval": "node eval/run.ts",
-    "typecheck": "tsc"
+    "typecheck": "tsc",
+    "test": "node --test"
   },
   "license": "MIT",
   "type": "module",

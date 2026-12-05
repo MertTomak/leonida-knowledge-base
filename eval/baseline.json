@@ -1,0 +1,6 @@
+{
+  "_comment": "Minimums for CI. `npm run eval` exits with an error if the knowledge base drops below any of these. Raise them when the results improve; never lower them to make a change pass.",
+  "hybrid": { "hit1": 0.8, "recall5": 0.95, "mrr": 0.85 },
+  "abstentionTestBalanced": 0.8,
+  "verdictProblems": 0
+}

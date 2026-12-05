@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test-and-eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Type check
+        run: npm run typecheck
+
+      - name: Unit tests (verdict rules)
+        run: npm test
+
+      - name: Cache the embedding model
+        uses: actions/cache@v4
+        with:
+          path: .cache/models
+          key: model-${{ hashFiles('src/embed.ts') }}
+
+      - name: Verdict check
+        run: npm run check
+
+      - name: Eval gate (fails if results drop below eval/baseline.json)
+        run: npm run eval
+
+      - name: Publish eval results
+        if: always()
+        run: test -f eval/results.md && cat eval/results.md >> "$GITHUB_STEP_SUMMARY" || true

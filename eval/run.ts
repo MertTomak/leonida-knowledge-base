@@ -4,7 +4,7 @@
 //   Compared across bm25, vector and hybrid search.
 // - Abstention: the "no match" threshold is tuned on the dev split only, then reported on the test split,
 //   so the reported number isn't fitted to the questions it's measured on.
-// Writes eval/results.md.
+// Writes eval/results.md and exits with an error if results fall below eval/baseline.json (the CI gate).
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { KnowledgeBase, ABSTAIN_THRESHOLD, type Mode } from "../src/kb.ts";
@@ -103,3 +103,20 @@ ${misses.join("\n") || "| none | | |"}
 writeFileSync(join(import.meta.dirname, "results.md"), md);
 console.log(md);
 if (bestT !== ABSTAIN_THRESHOLD) console.warn(`Note: tuned threshold ${bestT} differs from ABSTAIN_THRESHOLD ${ABSTAIN_THRESHOLD} in src/kb.ts.`);
+
+// CI gate: compare with the committed minimums. The abstention gate uses the threshold the app actually ships with.
+type Baseline = { hybrid: { hit1: number; recall5: number; mrr: number }; abstentionTestBalanced: number; verdictProblems: number };
+const baseline = JSON.parse(readFileSync(join(import.meta.dirname, "baseline.json"), "utf8")) as Baseline;
+const hybrid = retrieval("hybrid");
+const failures = [
+  hybrid.hit1 < baseline.hybrid.hit1 && `hybrid hit@1 ${pct(hybrid.hit1)} < ${pct(baseline.hybrid.hit1)}`,
+  hybrid.recall5 < baseline.hybrid.recall5 && `hybrid recall@5 ${pct(hybrid.recall5)} < ${pct(baseline.hybrid.recall5)}`,
+  hybrid.mrr < baseline.hybrid.mrr && `hybrid MRR ${hybrid.mrr.toFixed(3)} < ${baseline.hybrid.mrr}`,
+  testAbsCurrent.balanced < baseline.abstentionTestBalanced && `abstention balanced accuracy on test ${pct(testAbsCurrent.balanced)} < ${pct(baseline.abstentionTestBalanced)}`,
+  problems.length > baseline.verdictProblems && `${problems.length} claims break the verdict rules`,
+].filter((f): f is string => Boolean(f));
+if (failures.length) {
+  console.error(`\nEval gate FAILED:\n- ${failures.join("\n- ")}`);
+  process.exit(1);
+}
+console.log("Eval gate passed (eval/baseline.json).");
