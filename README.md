@@ -71,7 +71,7 @@ npm run eval                                    # rewrites eval/results.md, fail
 
 ### CI and the eval gate
 
-Every push and pull request runs type checking, the verdict-rule unit tests, the verdict check over all claims and the full evaluation ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)). `npm run eval` exits with an error if hybrid retrieval or abstention drops below the minimums in [`eval/baseline.json`](eval/baseline.json), or if any claim breaks the verdict rules. A change to the data, the search or the model that makes answers worse fails CI, and with branch protection it can't be merged. The results table is posted to the run's summary.
+Every push and pull request runs type checking, the verdict-rule unit tests, the verdict check over all claims and the full evaluation ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)). `npm run eval` exits with an error if hybrid retrieval or abstention drops below the minimums in [`eval/baseline.json`](eval/baseline.json), or if any claim breaks the verdict rules. A change to the data, the search or the model that makes answers worse fails CI, and with branch protection it can't be merged. The results table is posted to the run's summary. The numbers in this README come from a Mac. The quantized model gives slightly different similarities on Linux: in CI, hybrid recall@5 is 98.2% and test balanced accuracy is about 82%. That's why the baseline minimums leave a small margin.
 
 As an MCP server for Claude Code:
 
