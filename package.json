@@ -1,0 +1,32 @@
+{
+  "name": "leonida-knowledge-base",
+  "version": "1.0.0",
+  "description": "Source-grounded GTA 6 knowledge base with verdict labels, local hybrid search and an MCP server for agents",
+  "scripts": {
+    "build": "node src/cli.ts build",
+    "check": "node src/cli.ts check",
+    "search": "node src/cli.ts search",
+    "stats": "node src/cli.ts stats",
+    "mcp": "node src/mcp.ts",
+    "eval": "node eval/run.ts",
+    "typecheck": "tsc"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "allowScripts": {
+    "onnxruntime-node": false,
+    "protobufjs": false
+  }
+}

@@ -1,0 +1,487 @@
+[
+ {
+  "q": "how do I fight the devil",
+  "expect": [
+   "hell-fight",
+   "hell-start",
+   "hell-steps"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "what button do I hold to aim on PS5",
+  "expect": [
+   "ctl-aim"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "how to shoot on xbox",
+  "expect": [
+   "ctl-fire"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "how do I punch someone",
+  "expect": [
+   "ctl-melee"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "weapon wheel button xbox",
+  "expect": [
+   "ctl-loadout"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "how do I run on xbox",
+  "expect": [
+   "ctl-sprint-xbox"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "how to quick switch weapons",
+  "expect": [
+   "ctl-quickswap"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "which controller layout should I pick",
+  "expect": [
+   "ctl-schemes"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "handbrake button",
+  "expect": [
+   "ctl-driving"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "best sensitivity settings",
+  "expect": [
+   "set-sensitivity"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "should I turn off adaptive triggers",
+  "expect": [
+   "set-dualsense"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "what fps does it run at",
+  "expect": [
+   "perf-30fps"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "is there a 60fps mode on ps5 pro",
+  "expect": [
+   "perf-ps5pro",
+   "perf-30fps"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "what did the latest patch fix",
+  "expect": [
+   "patch-930-contents",
+   "patch-930"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "what version number is the november 30 update",
+  "expect": [
+   "patch-930"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "how many bugs did the update fix",
+  "expect": [
+   "patch-930-count"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "when is the PC release",
+  "expect": [
+   "pc-q1-2027",
+   "pc-2028-speculation"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "is GTA 6 coming to PC",
+  "expect": [
+   "pc-q1-2027",
+   "pc-2028-speculation"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "does it have Turkish subtitles",
+  "expect": [
+   "lang-turkish"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "how much does GTA 6 cost in Turkey",
+  "expect": [
+   "price-turkey",
+   "price-boxed-turkey"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "disc version price in Turkey",
+  "expect": [
+   "price-boxed-turkey"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "when did GTA 6 come out",
+  "expect": [
+   "release-date"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "which missions are points of no return",
+  "expect": [
+   "mis-pnr-list"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "what do I lose when I start Tourist Trap",
+  "expect": [
+   "mis-tourist-trap",
+   "mis-pnr-list"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "can I replay story missions",
+  "expect": [
+   "mis-no-replay"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "what does the hourglass icon on a mission mean",
+  "expect": [
+   "mis-hourglass"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "can I miss Race Against Yago",
+  "expect": [
+   "mis-yago",
+   "mis-yago-followups"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "is the meditation trophy missable",
+  "expect": [
+   "mis-meditation"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "is Pick Up Shayna timed",
+  "expect": [
+   "mis-shayna"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "how to make money without cheats",
+  "expect": [
+   "money-moses"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "how much does Moses pay for cars",
+  "expect": [
+   "money-moses"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "red dead redemption easter egg location",
+  "expect": [
+   "egg-undead-nightmare"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "where is the fast and furious car",
+  "expect": [
+   "car-penumbra"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "where is the drift car",
+  "expect": [
+   "car-elegy"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "pink Growler garage code",
+  "expect": [
+   "car-growler"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "where can I find the gold Infernus",
+  "expect": [
+   "car-gold-infernus"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "where is the Coquette",
+  "expect": [
+   "car-coquette"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "red Dubsta location",
+  "expect": [
+   "car-dubsta"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "do rare cars spawn randomly",
+  "expect": [
+   "car-fixed-spawns"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "where is the Toros",
+  "expect": [
+   "car-toros"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "what time does the hell event happen",
+  "expect": [
+   "hell-time"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "the metalheads garage is closed what do I do",
+  "expect": [
+   "hell-garage-closed"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "what do you get for beating Satan",
+  "expect": [
+   "hell-reward"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "what happens if I die in hell",
+  "expect": [
+   "hell-retry"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "how to find the UFO",
+  "expect": [
+   "ufo-start"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "where is the alien held",
+  "expect": [
+   "ufo-facility"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "rewards for saving the alien",
+  "expect": [
+   "ufo-reward"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "how to get The Truth Is Out There trophy",
+  "expect": [
+   "ufo-trophy"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "can you hug the alien",
+  "expect": [
+   "ufo-no-hug"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "which county is Port Gellhorn in",
+  "expect": [
+   "map-kelly"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "where is Mount Kalaga",
+  "expect": [
+   "map-lummox"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "is Key Lento in Vice-Dale",
+  "expect": [
+   "map-mariana",
+   "map-vice-dale"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "which county has Ambrosia",
+  "expect": [
+   "map-leonard"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "how much to register the Penumbra at Pay n Spray",
+  "expect": [
+   "car-penumbra-fee"
+  ],
+  "split": "test"
+ },
+ {
+  "q": "how many tattoos does the hell event give",
+  "expect": [
+   "hell-tattoos"
+  ],
+  "split": "dev"
+ },
+ {
+  "q": "does the game have a jetpack",
+  "expect": [],
+  "split": "dev"
+ },
+ {
+  "q": "where is the Mount Chiliad mystery",
+  "expect": [],
+  "split": "test"
+ },
+ {
+  "q": "how to get a helicopter early",
+  "expect": [],
+  "split": "dev"
+ },
+ {
+  "q": "what is the max wanted level",
+  "expect": [],
+  "split": "test"
+ },
+ {
+  "q": "can I buy a nightclub",
+  "expect": [],
+  "split": "dev"
+ },
+ {
+  "q": "how do I change Jason's haircut",
+  "expect": [],
+  "split": "test"
+ },
+ {
+  "q": "best car for street racing",
+  "expect": [],
+  "split": "dev"
+ },
+ {
+  "q": "where can I find a tank",
+  "expect": [],
+  "split": "test"
+ },
+ {
+  "q": "how to hold my breath longer underwater",
+  "expect": [],
+  "split": "dev"
+ },
+ {
+  "q": "does GTA 6 support VR",
+  "expect": [],
+  "split": "test"
+ },
+ {
+  "q": "how many safehouses are there",
+  "expect": [],
+  "split": "dev"
+ },
+ {
+  "q": "can I adopt a dog",
+  "expect": [],
+  "split": "test"
+ },
+ {
+  "q": "how do I switch characters",
+  "expect": [],
+  "split": "dev"
+ },
+ {
+  "q": "where is the casino",
+  "expect": [],
+  "split": "test"
+ },
+ {
+  "q": "is there a battle royale mode",
+  "expect": [],
+  "split": "dev"
+ },
+ {
+  "q": "how many save slots are there",
+  "expect": [],
+  "split": "test"
+ },
+ {
+  "q": "where to find a parachute",
+  "expect": [],
+  "split": "dev"
+ },
+ {
+  "q": "how to rob an ATM",
+  "expect": [],
+  "split": "test"
+ }
+]
